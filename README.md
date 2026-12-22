@@ -53,4 +53,4 @@
   <!---->
 </div>
 
-<p align="center"><sub>Krishiv Sharma · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=krishivsharmamr-alt">GitSkins</a></sub></p>
+<p align="center"><sub>Krishiv Sharma · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x"> ·</sub></p>
